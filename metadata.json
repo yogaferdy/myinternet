@@ -1,0 +1,7 @@
+{
+  "name": "TEKNISI FIBER OPTIK",
+  "description": "A comprehensive fiber optic network management tool for technicians featuring interactive maps, topology visualization, and infrastructure tracking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
